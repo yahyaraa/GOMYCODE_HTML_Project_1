@@ -1,0 +1,36 @@
+body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+header {
+    background-color: #333;
+    }
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: inline-block;
+    }
+nav a:hover {
+    background-color: #575757;
+    }
+main section {
+    padding: 50px;
+    }
+form input, form textarea, form button {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    width: 300px;
+    }
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    }
+video, audio {
+    display: block;
+    margin: 20px 0;
+    }
